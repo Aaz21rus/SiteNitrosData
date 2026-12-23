@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="57px" height="77px" viewBox="0 0 57 77" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 53 (72520) - https://sketchapp.com -->
+    <title>AA89B21D-4F84-4BD6-9700-F97DF85CE9AD</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <polygon id="path-1" points="0 77 56.802 77 56.802 0.488 0 0.488"></polygon>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-HD" transform="translate(-589.000000, -2528.000000)">
+            <g id="Group-24" transform="translate(589.000000, 2527.000000)">
+                <g id="Group-5" transform="translate(1.000000, 1.512100)" stroke="#0064FF" stroke-linecap="square" stroke-width="2">
+                    <polyline id="Stroke-1" points="54.4861 22.7638 54.4861 74.6838 0.3161 74.6838 0.3161 0.8038 42.1761 0.8038 54.4861 13.1238 54.4861 16.5968"></polyline>
+                    <polyline id="Stroke-3" stroke-linejoin="round" points="42.176 8.735 42.176 0.804 54.486 13.124 44.666 13.124"></polyline>
+                </g>
+                <polyline id="Stroke-6" stroke="#0064FF" stroke-width="2" stroke-linecap="square" points="43.176 8.4761 43.176 14.6361 45.666 14.6361"></polyline>
+                <polygon id="Stroke-7" stroke="#0064FF" stroke-width="2" stroke-linecap="square" points="10.301 34.4831 46.502 34.4831 46.502 20.3391 10.301 20.3391"></polygon>
+                <path d="M10.3005,41.8687 L46.5015,42.0247" id="Stroke-8" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M10.3005,44.4966 L10.3005,43.3266" id="Stroke-9" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M46.5017,44.4966 L46.5017,42.0246" id="Stroke-10" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M28.4011,44.4966 L28.4011,42.8096" id="Stroke-11" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M28.4011,37.2153 L28.4011,35.4833" id="Stroke-12" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M28.4011,61.9009 L28.4011,56.5259" id="Stroke-13" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <path d="M46.5017,61.9009 L46.5017,56.5259" id="Stroke-14" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                <polygon id="Stroke-15" stroke="#0064FF" stroke-width="2" stroke-linecap="square" points="6.686 56.5251 13.916 56.5251 13.916 49.2941 6.686 49.2941"></polygon>
+                <g id="Group-23" transform="translate(0.000000, 0.512100)">
+                    <path d="M28.4011,68.6149 L28.4011,68.6149 C26.4041,68.6149 24.7861,66.9959 24.7861,64.9999 C24.7861,63.0029 26.4041,61.3849 28.4011,61.3849 C30.3981,61.3849 32.0161,63.0029 32.0161,64.9999 C32.0161,66.9959 30.3981,68.6149 28.4011,68.6149 Z" id="Stroke-16" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                    <path d="M46.5017,68.6149 L46.5017,68.6149 C44.5047,68.6149 42.8867,66.9959 42.8867,64.9999 C42.8867,63.0029 44.5047,61.3849 46.5017,61.3849 C48.4987,61.3849 50.1167,63.0029 50.1167,64.9999 C50.1167,66.9959 48.4987,68.6149 46.5017,68.6149 Z" id="Stroke-18" stroke="#0064FF" stroke-width="2" stroke-linecap="square"></path>
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="Clip-21"></g>
+                    <polygon id="Stroke-20" stroke="#0064FF" stroke-width="2" stroke-linecap="square" mask="url(#mask-2)" points="24.786 56.018 50.117 56.018 50.117 48.778 24.786 48.778"></polygon>
+                    <path d="M14.0837,52.3976 L19.8337,52.3976" id="Stroke-22" stroke="#0064FF" stroke-width="2" stroke-linecap="square" mask="url(#mask-2)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
